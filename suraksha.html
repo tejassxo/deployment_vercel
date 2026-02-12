@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heal Space - A Digital Sanctuary for Students</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://placehold.co/1200x800/6d28d9/fdf4ff?text=Abstract+Calmness');
+            background-size: cover;
+            background-position: center;
+        }
+        .modal-overlay {
+            transition: opacity 0.3s ease;
+        }
+        .modal-content {
+            transition: transform 0.3s ease;
+        }
+        .step-active {
+            background-color: #fce7f3 !important;
+            color: #be185d !important;
+            border-color: #fce7f3 !important;
+        }
+    </style>
+</head>
+<body class="bg-violet-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <!-- Heal Space Logo -->
+                 <svg class="h-8 w-8 text-purple-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                </svg>
+                <span class="text-xl font-bold text-gray-800">Heal Space</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                 <div class="hidden md:flex items-center space-x-6 text-gray-600">
+                    <a href="#features" class="hover:text-purple-600 transition">Features</a>
+                    <a href="#ai-toolkit" class="hover:text-purple-600 transition">✨ AI Toolkit</a>
+                    <a href="#opportunities" class="hover:text-purple-600 transition">Opportunities</a>
+                    <a href="#safety" class="hover:text-purple-600 transition">Our Commitment</a>
+                </div>
+                 <a href="#login" class="login-btn bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition shadow">Login / Sign Up</a>
+            </div>
+        </nav>
+        <div class="bg-pink-100 text-pink-800 text-center py-2 text-sm">
+            <strong>In Crisis?</strong> Call the 24/7 National Mental Health Helpline: <a href="tel:14416" class="font-bold underline">14416</a> or <a href="tel:18008914416" class="font-bold underline">1800-891-4416</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white">
+            <div class="container mx-auto px-6 py-24 md:py-32 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">A Caring Space for Students</h1>
+                <p class="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto mb-8">
+                    Your confidential sanctuary for well-being. A safe space to heal, connect, and grow.
+                </p>
+                <a href="#login" class="login-btn bg-white text-purple-600 font-bold px-8 py-4 rounded-lg hover:bg-gray-200 transition-transform transform hover:scale-105 shadow-lg text-lg">
+                    Get Started Securely
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">A Holistic Approach to Wellness</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">From professional support to community connection, find the help that's right for you.</p>
+                </div>
+                <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-10">
+                    <!-- Professional Telehealth Card -->
+                    <div class="bg-violet-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+                        <div class="flex items-center space-x-4 mb-4">
+                             <div class="bg-purple-100 p-3 rounded-full">
+                                <svg class="h-8 w-8 text-purple-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m12 0v-1.5a6 6 0 00-6-6v-1.5a6 6 0 00-6 6v1.5m6 7.5a6 6 0 00-6-6" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold">Professional Telehealth</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed flex-grow">
+                            Connect with licensed counselors through secure video calls. Check below to see if you have an appointment or to book a new one.
+                        </p>
+                        <div class="mt-4 text-sm flex items-center">
+                            <input type="checkbox" id="appointment-check" class="h-4 w-4 rounded border-gray-300 text-purple-600 focus:ring-purple-500">
+                            <label for="appointment-check" class="ml-2 text-gray-700">I have an appointment now</label>
+                        </div>
+                        <button class="mt-4 w-full bg-purple-100 text-purple-700 font-bold py-3 px-4 rounded-lg hover:bg-purple-200 transition" id="telehealth-action-btn">Book an Appointment</button>
+                    </div>
+
+                    <!-- Peer Solution Circles Card -->
+                    <div class="bg-violet-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+                        <div class="flex items-center space-x-4 mb-4">
+                             <div class="bg-pink-100 p-3 rounded-full">
+                                <svg class="h-8 w-8 text-pink-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 20.25c4.97 0 9-3.694 9-8.25s-4.03-8.25-9-8.25S3 7.444 3 12c0 2.104.859 4.023 2.273 5.48.432.447.74 1.04.586 1.641a4.483 4.483 0 01-.923 1.785A5.969 5.969 0 006 21c1.282 0 2.47-.402 3.445-1.087.81.22 1.668.337 2.555.337z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold">Peer Solution Circles</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed flex-grow">
+                            Join a guided group audio session with peers facing similar challenges. Work together to share, brainstorm, and find actionable solutions.
+                        </p>
+                        <button class="mt-6 w-full bg-pink-100 text-pink-700 font-bold py-3 px-4 rounded-lg hover:bg-pink-200 transition" id="launch-peer-chat-btn">Join a Solution Circle</button>
+                    </div>
+
+                    <!-- Stress Release Game Card -->
+                    <div class="bg-violet-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col lg:col-span-3">
+                        <div class="flex items-center space-x-4 mb-4">
+                             <div class="bg-orange-100 p-3 rounded-full">
+                                 <svg class="h-8 w-8 text-orange-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-bold">Stress Release Zone</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed flex-grow">
+                            Take a break and play "Calm Canvas," a satisfying game designed to help you relax and refocus. This feature is supported by non-intrusive ads to help keep our core services free.
+                        </p>
+                        <button class="mt-6 w-full bg-orange-100 text-orange-700 font-bold py-3 px-4 rounded-lg hover:bg-orange-200 transition" id="launch-game-btn">Enter the Calm Canvas</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Wellness Toolkit Section -->
+        <section id="ai-toolkit" class="py-20 bg-violet-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">✨ Your AI Companion, 'Saathi'</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Feeling overwhelmed or need to clear your head? Share what's on your mind and get an instant, supportive reflection.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg p-8 border border-gray-200">
+                    <div id="reflection-form">
+                        <label for="user-input" class="block text-lg font-semibold text-gray-700 mb-2">How are you feeling right now?</label>
+                        <textarea id="user-input" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 transition" placeholder="e.g., 'I'm feeling really stressed about my upcoming exams and can't focus.'"></textarea>
+                        <p class="text-xs text-gray-500 mt-2">Your entry is anonymous and will not be saved.</p>
+                        <button id="get-reflection-btn" class="mt-4 w-full bg-purple-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-purple-700 transition shadow-md flex items-center justify-center">
+                            Get a Guided Reflection
+                        </button>
+                    </div>
+                    <div id="loading-state" class="hidden text-center">
+                        <svg class="animate-spin h-8 w-8 text-purple-600 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                        <p class="mt-4 text-gray-600">Your companion 'Saathi' is thinking...</p>
+                    </div>
+                    <div id="response-state" class="hidden">
+                         <h4 class="text-lg font-semibold text-gray-800 mb-2">A Moment of Reflection from Saathi:</h4>
+                         <div id="ai-response" class="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg text-gray-700">
+                            <!-- AI response will be injected here -->
+                         </div>
+                         <button id="reset-btn" class="mt-6 w-full bg-gray-200 text-gray-700 font-bold py-2 px-4 rounded-lg hover:bg-gray-300 transition">
+                            Start a New Reflection
+                         </button>
+                    </div>
+                     <p class="text-xs text-center text-gray-500 mt-6">
+                        Disclaimer: This AI tool is for supportive reflection and is not a substitute for professional medical advice. If you are in crisis, please call the 24/7 Support Line.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Wellness and Opportunities Section -->
+        <section id="opportunities" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Wellness & Opportunities</h2>
+                    <p class="text-gray-600 mt-2 max-w-3xl mx-auto">Heal Space is an ecosystem of care. We're dedicated to fostering mental and financial well-being by creating opportunities within our community.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Join Professional Team Card -->
+                    <div class="bg-violet-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+                        <div class="flex items-center space-x-4 mb-4">
+                             <div class="bg-sky-100 p-3 rounded-full">
+                                <svg class="h-8 w-8 text-sky-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold">Join Our Professional Team</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed flex-grow">
+                            Are you a qualified psychologist or therapist passionate about student mental health? We have opportunities for you to make a real impact.
+                        </p>
+                        <button class="mt-6 w-full bg-sky-100 text-sky-700 font-bold py-3 px-4 rounded-lg hover:bg-sky-200 transition" id="view-jobs-btn">View Job Opportunities</button>
+                    </div>
+
+                    <!-- Become a Peer Moderator Card -->
+                    <div class="bg-violet-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow border border-gray-200 flex flex-col">
+                        <div class="flex items-center space-x-4 mb-4">
+                             <div class="bg-fuchsia-100 p-3 rounded-full">
+                                <svg class="h-8 w-8 text-fuchsia-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold">Become a Peer Moderator</h3>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed flex-grow">
+                            Empower your peers and gain valuable experience. We offer paid opportunities for students to become trained moderators for our Solution Circles.
+                        </p>
+                        <button class="mt-6 w-full bg-fuchsia-100 text-fuchsia-700 font-bold py-3 px-4 rounded-lg hover:bg-fuchsia-200 transition" id="apply-moderator-btn">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 bg-violet-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">A Simple Path to Support</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-white shadow-md p-4 rounded-full mb-4">
+                           <span class="text-3xl font-bold text-purple-600">1</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Sign Up Anonymously</h3>
+                        <p class="text-gray-600">Create your secure account with just a student ID. Your personal details are never required.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-white shadow-md p-4 rounded-full mb-4">
+                           <span class="text-3xl font-bold text-purple-600">2</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Explore Your Options</h3>
+                        <p class="text-gray-600">Use the AI Toolkit for instant support, find a peer circle, or book a session with a professional counselor.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-white shadow-md p-4 rounded-full mb-4">
+                           <span class="text-3xl font-bold text-purple-600">3</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Get Confidential Help</h3>
+                        <p class="text-gray-600">Engage in a way that feels right for you, knowing your privacy is protected every step of the way.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Safety & Confidentiality Section -->
+        <section id="safety" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                     <h2 class="text-3xl md:text-4xl font-bold">Your Safety is Our Foundation</h2>
+                    <p class="text-gray-600 mt-2 max-w-3xl mx-auto">This platform is built on an unbreakable promise of trust, security, and confidentiality, backed by a commitment to ethical practices.</p>
+                </div>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                     <div class="bg-violet-50 p-6 rounded-lg border-l-4 border-purple-500">
+                        <h4 class="font-bold text-lg mb-2">Government Oversight & Accountability</h4>
+                        <p class="text-gray-600">As an official government-supported initiative, this platform adheres to the highest standards of public trust and accountability.</p>
+                    </div>
+                    <div class="bg-violet-50 p-6 rounded-lg border-l-4 border-purple-500">
+                        <h4 class="font-bold text-lg mb-2">Complete Anonymity</h4>
+                        <p class="text-gray-600">Your identity is protected. We use anonymous IDs to ensure your interactions are always confidential.</p>
+                    </div>
+                     <div class="bg-violet-50 p-6 rounded-lg border-l-4 border-pink-500">
+                        <h4 class="font-bold text-lg mb-2">Data Sovereignty & Security</h4>
+                        <p class="text-gray-600">All data is encrypted and stored securely on servers within India, compliant with the DPDPA and national security standards.</p>
+                    </div>
+                    <div class="bg-violet-50 p-6 rounded-lg border-l-4 border-pink-500">
+                        <h4 class="font-bold text-lg mb-2">Ethical AI & Moderation</h4>
+                        <p class="text-gray-600">Our AI is designed for supportive reflection only. All peer forums are moderated by trained professionals to ensure a safe environment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="login-cta" class="bg-purple-700 text-white">
+             <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Take the First Step?</h2>
+                <p class="text-purple-200 max-w-2xl mx-auto mb-8">Your journey to well-being starts here. Create your secure and anonymous account today.</p>
+                <a href="#login" class="login-btn bg-white text-purple-600 font-bold px-8 py-4 rounded-lg hover:bg-gray-200 transition-transform transform hover:scale-105 shadow-lg text-lg">
+                    Sign Up Securely
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="font-bold text-lg mb-2">Heal Space</h4>
+                    <p class="text-gray-400 text-sm">A government-supported initiative to support student mental health and well-being across India.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-2">Quick Links</h4>
+                    <ul class="text-gray-400 text-sm space-y-2">
+                        <li><a href="#features" class="hover:text-white">Features</a></li>
+                        <li><a href="#opportunities" class="hover:text-white">Opportunities</a></li>
+                        <li><a href="#safety" class="hover:text-white">Privacy & Safety</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-2">Contact & Support</h4>
+                     <p class="text-gray-400 text-sm">For technical support, email: <a href="mailto:support@healspace.gov.in" class="underline">support@healspace.gov.in</a></p>
+                    <p class="text-gray-400 text-sm mt-2"><strong>Crisis Helpline:</strong> <a href="tel:14416" class="underline">14416</a> or <a href="tel:18008914416" class="underline">1800-891-4416</a></p>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Heal Space Initiative. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALS -->
+    <!-- All modals and script are unchanged as they are functional and will adapt to the new theme colors automatically -->
+    <!-- Login/Sign Up Modal -->
+    <div id="auth-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl p-8 w-full max-w-md m-4 transform scale-95 modal-content">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-2xl font-bold">Welcome to Heal Space</h3>
+                <button id="close-auth-modal-btn" class="text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+            </div>
+            <p class="text-gray-600 mb-6">Sign in to access all features securely.</p>
+            <form>
+                <div class="mb-4">
+                    <label for="email" class="block text-sm font-medium text-gray-700">Registered Email / Student ID</label>
+                    <input type="email" id="email" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                <div class="mb-6">
+                    <label for="password" class="block text-sm font-medium text-gray-700">Password</label>
+                    <input type="password" id="password" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                <button type="submit" class="w-full bg-purple-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-purple-700 transition">
+                    Login Securely
+                </button>
+            </form>
+             <p class="text-xs text-center text-gray-500 mt-4">
+                Your login is for access only. All your interactions within Heal Space are confidential.
+            </p>
+        </div>
+    </div>
+
+    <!-- Book Appointment Modal -->
+    <div id="book-appointment-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl p-8 w-full max-w-lg m-4 transform scale-95 modal-content">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-2xl font-bold">Book an Appointment</h3>
+                <button id="close-book-appointment-modal-btn" class="text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+            </div>
+            <p class="text-gray-600 mb-6">Select a date and time that works for you. All sessions are confidential.</p>
+            <!-- A real app would have a dynamic calendar here -->
+            <div class="bg-slate-100 p-4 rounded-lg text-center">
+                <p class="font-semibold">Simulated Appointment Booker</p>
+                <p class="text-sm text-gray-600 mt-2">Please select an available slot.</p>
+                 <div class="grid grid-cols-2 gap-4 mt-4">
+                    <button class="bg-purple-500 text-white p-3 rounded-lg hover:bg-purple-600">Today, 2:00 PM</button>
+                    <button class="bg-purple-500 text-white p-3 rounded-lg hover:bg-purple-600">Today, 4:00 PM</button>
+                    <button class="bg-gray-300 text-gray-500 p-3 rounded-lg cursor-not-allowed" disabled>Tomorrow, 10:00 AM</button>
+                    <button class="bg-purple-500 text-white p-3 rounded-lg hover:bg-purple-600">Tomorrow, 11:00 AM</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Opportunities Modal -->
+    <div id="jobs-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl p-8 w-full max-w-2xl m-4 transform scale-95 modal-content">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold">Job Opportunities for Professionals</h3>
+                <button id="close-jobs-modal-btn" class="text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+            </div>
+            <div class="space-y-4">
+                <div class="p-4 border rounded-lg">
+                    <h4 class="font-bold text-lg">Licensed Clinical Psychologist (Remote)</h4>
+                    <p class="text-sm text-gray-600">Provide telehealth services to students. Must be licensed in India. Flexible hours.</p>
+                </div>
+                <div class="p-4 border rounded-lg">
+                    <h4 class="font-bold text-lg">Part-Time Counselor (Remote)</h4>
+                    <p class="text-sm text-gray-600">Offer text-based and video support. Minimum 10 hours/week.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Moderator Application Modal -->
+    <div id="moderator-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl p-8 w-full max-w-lg m-4 transform scale-95 modal-content">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-2xl font-bold">Apply to be a Peer Moderator</h3>
+                <button id="close-moderator-modal-btn" class="text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+            </div>
+            <p class="text-gray-600 mb-6">Help create a safe space for your peers. This is a paid, part-time position for current students. Training will be provided.</p>
+            <form>
+                 <div class="mb-4">
+                    <label for="student-id" class="block text-sm font-medium text-gray-700">Student ID</label>
+                    <input type="text" id="student-id" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500">
+                </div>
+                 <div class="mb-4">
+                    <label for="why-moderator" class="block text-sm font-medium text-gray-700">Why do you want to be a moderator? (Briefly)</label>
+                    <textarea id="why-moderator" rows="3" class="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-fuchsia-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-fuchsia-700 transition">Submit Application</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Video Call Modal -->
+    <div id="video-call-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-75 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-gray-800 text-white rounded-lg shadow-xl w-full max-w-4xl h-[90vh] m-4 flex flex-col p-4">
+            <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-2 relative">
+                <!-- Counselor's Video -->
+                <div class="relative bg-black rounded-lg flex items-center justify-center">
+                    <img src="https://placehold.co/800x600/1a1a1a/ffffff?text=Counselor" class="object-cover h-full w-full rounded-lg">
+                    <span class="absolute bottom-2 left-2 bg-black bg-opacity-50 px-2 py-1 text-sm rounded">Dr. Anjali Sharma</span>
+                </div>
+                <!-- Student's Video -->
+                <div class="relative bg-black rounded-lg flex items-center justify-center">
+                     <img src="https://placehold.co/800x600/1a1a1a/ffffff?text=You" class="object-cover h-full w-full rounded-lg">
+                    <span class="absolute bottom-2 left-2 bg-black bg-opacity-50 px-2 py-1 text-sm rounded">Your Anonymous ID</span>
+                </div>
+                 <p class="absolute top-2 left-1/2 -translate-x-1/2 bg-green-600 text-white text-xs px-3 py-1 rounded-full flex items-center space-x-1">
+                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    <span>End-to-End Encrypted</span>
+                </p>
+            </div>
+            <div class="flex-shrink-0 flex items-center justify-center space-x-4 p-4 bg-gray-900 rounded-b-lg mt-2">
+                <button class="p-3 bg-gray-700 rounded-full hover:bg-gray-600" title="Mute/Unmute">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>
+                </button>
+                 <button class="p-3 bg-gray-700 rounded-full hover:bg-gray-600" title="Turn Camera Off/On">
+                     <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9A2.25 2.25 0 004.5 18.75z" /></svg>
+                </button>
+                <button id="end-call-btn" class="p-3 bg-red-600 rounded-full hover:bg-red-700 transition-transform transform hover:scale-110" title="End Call">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 3.75L18 6m0 0l2.25 2.25M18 6l2.25-2.25M18 6l-2.25 2.25m-7.5 12.75h1.5m-1.5 0a.375.375 0 01-.375-.375V17.25c0-1.01.815-1.833 1.833-1.833h2.252a1.833 1.833 0 011.833 1.833v2.625c0 .207-.168.375-.375.375h-1.5m-1.5 0h-1.5Z" /></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stress Release Game Modal -->
+    <div id="game-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-75 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-4xl h-[90vh] m-4 flex flex-col p-4 transform scale-95 modal-content">
+            <!-- Pre-game Ad Screen -->
+            <div id="pre-game-screen" class="flex flex-col items-center justify-center h-full text-center">
+                <h3 class="text-2xl font-bold">Welcome to the Calm Canvas</h3>
+                <p class="text-gray-600 mt-2 mb-6">A brief message from our sponsors allows us to keep Heal Space free.</p>
+                <div class="w-full max-w-md bg-gray-200 h-64 mb-6 flex items-center justify-center">
+                    <p class="text-gray-500">[Simulated Skippable Video Ad]</p>
+                </div>
+                <button id="start-game-btn" class="bg-orange-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-orange-700 transition opacity-0" disabled>Start</button>
+                <p id="ad-timer" class="text-sm text-gray-500 mt-2">You can skip in 5 seconds...</p>
+            </div>
+            
+            <!-- Game Screen -->
+            <div id="game-screen" class="hidden flex-col h-full">
+                <div class="relative flex-grow">
+                    <canvas id="game-canvas" class="absolute top-0 left-0 w-full h-full bg-slate-100 rounded-t-lg"></canvas>
+                </div>
+                <div class="flex-shrink-0 p-2 bg-gray-200 rounded-b-lg text-center text-xs text-gray-500">
+                    [ Placeholder for a non-intrusive banner ad ]
+                </div>
+            </div>
+            <button id="close-game-btn" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+        </div>
+    </div>
+
+    <!-- AI Matchmaking Modal -->
+    <div id="matchmaking-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl p-8 w-full max-w-lg m-4 transform scale-95 modal-content">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-2xl font-bold">Find Your Solution Circle</h3>
+                <button id="close-matchmaking-btn" class="text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+            </div>
+            <p class="text-gray-600 mb-6">To connect you with the right peers, please briefly and anonymously describe what's on your mind. Our AI will find the best circle for you.</p>
+            <div id="matchmaking-input-div">
+                <textarea id="matchmaking-input" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 focus:border-pink-500 transition" placeholder="e.g., 'I can't stop worrying about my upcoming exams' or 'I'm finding it hard to make new friends here.'"></textarea>
+                <p class="text-xs text-gray-500 mt-2">This is confidential and used only for matching.</p>
+                <button id="find-circle-btn" class="mt-4 w-full bg-pink-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-pink-700 transition shadow-md">
+                    Find My Circle
+                </button>
+            </div>
+            <div id="matchmaking-loading-div" class="hidden text-center py-8">
+                <svg class="animate-spin h-8 w-8 text-pink-600 mx-auto" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                <p class="mt-4 text-gray-600">Analyzing your concern and finding the best match...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Peer Solution Circle Modal (Group Audio Call) -->
+    <div id="solution-circle-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-75 modal-overlay opacity-0 pointer-events-none">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-4xl h-[90vh] m-4 flex flex-col transform scale-95 modal-content">
+            <div class="p-4 border-b flex justify-between items-center bg-slate-50 rounded-t-lg">
+                <div>
+                    <h3 id="solution-circle-title" class="text-lg font-bold">Exam Stress Solution Circle</h3>
+                    <p class="text-xs text-green-600">● 5 Members in Session | Moderated Call</p>
+                </div>
+                <button id="close-solution-circle-btn" class="text-gray-500 hover:text-gray-800 text-3xl leading-none">&times;</button>
+            </div>
+            <div class="flex-grow p-6 grid grid-cols-2 md:grid-cols-3 gap-6 overflow-y-auto bg-slate-100">
+                <!-- Peer Avatars -->
+                <div class="flex flex-col items-center justify-center space-y-2">
+                    <div class="relative">
+                        <img class="w-24 h-24 rounded-full bg-teal-200" src="https://placehold.co/96x96/a7f3d0/333?text=You" alt="You">
+                    </div>
+                    <span class="font-semibold">BravePanda (You)</span>
+                </div>
+                 <div class="flex flex-col items-center justify-center space-y-2">
+                    <img class="w-24 h-24 rounded-full bg-rose-200" src="https://placehold.co/96x96/fecaca/333?text=CF" alt="CleverFox">
+                    <span class="font-semibold">CleverFox</span>
+                </div>
+                <div class="flex flex-col items-center justify-center space-y-2">
+                    <img class="w-24 h-24 rounded-full bg-amber-200" src="https://placehold.co/96x96/fde68a/333?text=KW" alt="KindWolf">
+                    <span class="font-semibold">KindWolf</span>
+                </div>
+                 <div class="flex flex-col items-center justify-center space-y-2">
+                    <img class="w-24 h-24 rounded-full bg-sky-200" src="https://placehold.co/96x96/bfdbfe/333?text=SO" alt="WiseOwl">
+                    <span class="font-semibold">WiseOwl</span>
+                </div>
+                <div class="flex flex-col items-center justify-center space-y-2">
+                    <img class="w-24 h-24 rounded-full bg-violet-200" src="https://placehold.co/96x96/ddd6fe/333?text=GD" alt="GentleDeer">
+                    <span class="font-semibold">GentleDeer</span>
+                </div>
+            </div>
+            <div class="flex-shrink-0 p-4 border-t bg-white space-y-4">
+                <div class="flex justify-center items-center space-x-2">
+                    <div class="step step-1 step-active border border-gray-300 bg-gray-200 text-gray-600 px-4 py-2 rounded-full font-semibold">1. Share Challenge</div>
+                    <div class="flex-1 h-px bg-gray-300"></div>
+                    <div class="step step-2 border border-gray-300 bg-gray-200 text-gray-600 px-4 py-2 rounded-full font-semibold">2. Brainstorm Ideas</div>
+                    <div class="flex-1 h-px bg-gray-300"></div>
+                    <div class="step step-3 border border-gray-300 bg-gray-200 text-gray-600 px-4 py-2 rounded-full font-semibold">3. Action Step</div>
+                </div>
+                <div id="step-content" class="bg-slate-50 p-4 rounded-lg min-h-[100px]">
+                    <!-- Content will be injected by JS -->
+                </div>
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center justify-center space-x-2">
+                        <button class="p-3 bg-gray-200 rounded-full hover:bg-gray-300" title="Mute/Unmute">
+                            <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" /></svg>
+                        </button>
+                    </div>
+                     <button id="next-step-btn" class="bg-pink-600 text-white font-bold py-3 px-6 rounded-lg hover:bg-pink-700 transition">Next Step</button>
+                    <button id="leave-session-btn" class="bg-gray-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-gray-600 transition">Leave Session</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- Gemini API Call and AI Toolkit Logic ---
+        const reflectionForm = document.getElementById('reflection-form');
+        const loadingState = document.getElementById('loading-state');
+        const responseState = document.getElementById('response-state');
+        const getReflectionBtn = document.getElementById('get-reflection-btn');
+        const userInput = document.getElementById('user-input');
+        const aiResponse = document.getElementById('ai-response');
+        const resetBtn = document.getElementById('reset-btn');
+
+        const API_KEY = ""; // In a real app, this would be handled securely. For this environment, it's left empty.
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${API_KEY}`;
+
+        const systemPrompt = `You are 'Saathi', an AI wellness companion. Your persona is that of a wise, empathetic, and gentle friend. Your goal is to make the student feel heard, validated, and safe.
+        
+Your communication style must be:
+- **Warm and Human-like:** Use natural language. Avoid robotic phrasing. Vary your sentence structure. Start with phrases like, "I hear you," or "That sounds really tough."
+- **Deeply Validating:** Acknowledge the user's feelings directly. For example, "It's completely understandable to feel stressed about exams."
+- **Culturally Aware:** Your suggestions should be relevant to a student in India.
+- **Concise and Gentle:** Keep responses short, calming, and easy to digest.
+
+**Response Structure:**
+1.  **Empathize & Validate (1-2 sentences):** Start by directly acknowledging and validating their specific feeling.
+2.  **Gentle Invitation (1 sentence):** Offer a single, simple micro-step. Frame it as an option, not a command. Good examples: "For just a moment, maybe you could listen to a favorite soothing song?" or "I wonder if taking three slow, deep breaths might bring a tiny bit of calm."
+3.  **Warm Closing (1 sentence):** End with a kind and encouraging thought, like "Please be gentle with yourself," or "Remember, this feeling isn't permanent."
+
+**Crucial Safety Rules:**
+- **NEVER Diagnose or Advise:** Do not use clinical terms. Do not give medical advice.
+- **Crisis Protocol:** If the user's message contains any hint of self-harm, crisis, or immediate danger, your ONLY response must be: "It sounds like you are in immense pain, and it is vital that you speak with someone who can provide immediate support. Please, call the National Mental Health Helpline right now at 14416 or 1800-891-4416. They are there for you."`;
+
+        const callGeminiAPI = async (prompt) => {
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+            };
+            
+            let response;
+            let retries = 3;
+            let delay = 1000;
+
+            for (let i = 0; i < retries; i++) {
+                try {
+                    response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        const result = await response.json();
+                        const candidate = result.candidates?.[0];
+                        if (candidate && candidate.content?.parts?.[0]?.text) {
+                            return candidate.content.parts[0].text;
+                        } else {
+                           throw new Error("Invalid response structure from API.");
+                        }
+                    } else if (response.status === 429 || response.status >= 500) {
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        delay *= 2;
+                    } else {
+                        const errorResult = await response.json();
+                        console.error("API Error:", errorResult);
+                        return "I'm having a little trouble responding right now. Please try again in a moment.";
+                    }
+                } catch (error) {
+                    console.error("Fetch Error:", error);
+                     if (i === retries - 1) {
+                        return "I'm having a little trouble connecting. Please check your connection and try again.";
+                    }
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    delay *= 2;
+                }
+            }
+            return "I'm currently unable to respond. Please try again later.";
+        };
+
+        getReflectionBtn.addEventListener('click', async () => {
+            const userText = userInput.value.trim();
+            if (userText) {
+                reflectionForm.classList.add('hidden');
+                loadingState.classList.remove('hidden');
+                responseState.classList.add('hidden');
+                const responseText = await callGeminiAPI(userText);
+                aiResponse.innerText = responseText;
+                loadingState.classList.add('hidden');
+                responseState.classList.remove('hidden');
+            }
+        });
+
+        resetBtn.addEventListener('click', () => {
+            responseState.classList.add('hidden');
+            userInput.value = '';
+            reflectionForm.classList.remove('hidden');
+        });
+
+        // --- UI Interactivity Logic (Modals & Smooth Scroll) ---
+        document.addEventListener('DOMContentLoaded', () => {
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href.length > 1) { // Ensure it's not just "#"
+                        // Let modal buttons handle their own logic
+                        if (this.classList.contains('login-btn')) {
+                            e.preventDefault();
+                            const authModal = document.getElementById('auth-modal');
+                            authModal.classList.remove('pointer-events-none', 'opacity-0');
+                            authModal.querySelector('.modal-content').classList.remove('scale-95');
+                        } else {
+                            const targetElement = document.getElementById(href.substring(1));
+                             if (targetElement) {
+                                e.preventDefault();
+                                targetElement.scrollIntoView({ behavior: 'smooth' });
+                            }
+                        }
+                    }
+                });
+            });
+            
+            // Generic Modal Open/Close Logic
+            const setupModal = (modalId, openBtnIds, closeBtnIds) => {
+                const modal = document.getElementById(modalId);
+                const modalContent = modal.querySelector('.modal-content');
+
+                const openModal = () => {
+                    modal.classList.remove('pointer-events-none', 'opacity-0');
+                    if (modalContent) modalContent.classList.remove('scale-95');
+                };
+
+                const closeModal = () => {
+                    modal.classList.add('opacity-0');
+                    if (modalContent) modalContent.classList.add('scale-95');
+                    setTimeout(() => {
+                        modal.classList.add('pointer-events-none');
+                    }, 300);
+                };
+
+                openBtnIds.forEach(id => {
+                    const btn = document.getElementById(id);
+                    if(btn) btn.addEventListener('click', openModal);
+                });
+
+                closeBtnIds.forEach(id => {
+                    const btn = document.getElementById(id);
+                    if(btn) btn.addEventListener('click', closeModal);
+                });
+                
+                // Close by clicking overlay
+                 modal.addEventListener('click', (e) => {
+                    if (e.target === modal) closeModal();
+                });
+            };
+
+            // Setup all modals
+            setupModal('auth-modal', Array.from(document.querySelectorAll('.login-btn')).map(btn => btn.id || (btn.id = `login-btn-${Math.random()}`)), ['close-auth-modal-btn']);
+            setupModal('book-appointment-modal', [], ['close-book-appointment-modal-btn']);
+            setupModal('jobs-modal', ['view-jobs-btn'], ['close-jobs-modal-btn']);
+            setupModal('moderator-modal', ['apply-moderator-btn'], ['close-moderator-modal-btn']);
+            setupModal('video-call-modal', [], ['end-call-btn']);
+            setupModal('solution-circle-modal', [], ['close-solution-circle-btn', 'leave-session-btn']); // Launch is now handled by matchmaking
+            setupModal('matchmaking-modal', ['launch-peer-chat-btn'], ['close-matchmaking-btn']);
+            setupModal('game-modal', ['launch-game-btn'], ['close-game-btn']);
+
+            // --- Dynamic Telehealth Button ---
+            const appointmentCheck = document.getElementById('appointment-check');
+            const telehealthActionBtn = document.getElementById('telehealth-action-btn');
+            const bookAppointmentModal = document.getElementById('book-appointment-modal');
+            const videoCallModal = document.getElementById('video-call-modal');
+            
+            appointmentCheck.addEventListener('change', () => {
+                if (appointmentCheck.checked) {
+                    telehealthActionBtn.textContent = "Launch Secure Session";
+                    telehealthActionBtn.classList.remove('bg-teal-100', 'text-teal-700', 'hover:bg-teal-200');
+                    telehealthActionBtn.classList.add('bg-green-500', 'text-white', 'hover:bg-green-600');
+                } else {
+                    telehealthActionBtn.textContent = "Book an Appointment";
+                    telehealthActionBtn.classList.add('bg-teal-100', 'text-teal-700', 'hover:bg-teal-200');
+                    telehealthActionBtn.classList.remove('bg-green-500', 'text-white', 'hover:bg-green-600');
+                }
+            });
+
+            telehealthActionBtn.addEventListener('click', () => {
+                if (appointmentCheck.checked) {
+                     videoCallModal.classList.remove('pointer-events-none', 'opacity-0');
+                     videoCallModal.querySelector('.modal-content').classList.remove('scale-95');
+                } else {
+                    bookAppointmentModal.classList.remove('pointer-events-none', 'opacity-0');
+                    bookAppointmentModal.querySelector('.modal-content').classList.remove('scale-95');
+                }
+            });
+
+
+            // --- Game Logic ---
+            const gameModal = document.getElementById('game-modal');
+            const preGameScreen = document.getElementById('pre-game-screen');
+            const gameScreen = document.getElementById('game-screen');
+            const startGameBtn = document.getElementById('start-game-btn');
+            const adTimer = document.getElementById('ad-timer');
+            const launchGameBtn = document.getElementById('launch-game-btn');
+
+            let adCountdown;
+            launchGameBtn.addEventListener('click', () => {
+                preGameScreen.classList.remove('hidden');
+                gameScreen.classList.add('hidden');
+                startGameBtn.classList.add('opacity-0');
+                startGameBtn.disabled = true;
+
+                let timeLeft = 5;
+                adTimer.textContent = `You can start in ${timeLeft} seconds...`;
+                
+                adCountdown = setInterval(() => {
+                    timeLeft--;
+                    adTimer.textContent = `You can start in ${timeLeft} seconds...`;
+                    if (timeLeft <= 0) {
+                        clearInterval(adCountdown);
+                        adTimer.textContent = 'You can start now!';
+                        startGameBtn.disabled = false;
+                        startGameBtn.classList.remove('opacity-0');
+                    }
+                }, 1000);
+            });
+            
+            document.getElementById('close-game-btn').addEventListener('click', () => {
+                clearInterval(adCountdown);
+                 if (animationFrameId) {
+                    cancelAnimationFrame(animationFrameId);
+                    animationFrameId = null;
+                }
+            });
+
+            const canvas = document.getElementById('game-canvas');
+            const ctx = canvas.getContext('2d');
+            let bubbles = [];
+            let particles = [];
+            let animationFrameId;
+
+            const resizeCanvas = () => {
+                if (canvas.offsetWidth > 0 && canvas.offsetHeight > 0) {
+                    canvas.width = canvas.offsetWidth;
+                    canvas.height = canvas.offsetHeight;
+                }
+            };
+
+            class Bubble {
+                constructor(x, y, radius, color, velocity) {
+                    this.x = x;
+                    this.y = y;
+                    this.radius = radius;
+                    this.color = color;
+                    this.velocity = velocity;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, false);
+                    ctx.fillStyle = this.color;
+                    ctx.fill();
+                    ctx.closePath();
+                }
+                update() {
+                    this.y -= this.velocity;
+                    this.draw();
+                }
+            }
+
+            class Particle {
+                 constructor(x, y, radius, color, velocity) {
+                    this.x = x;
+                    this.y = y;
+                    this.radius = radius;
+                    this.color = color;
+                    this.velocity = velocity;
+                    this.alpha = 1;
+                }
+                draw() {
+                    ctx.save();
+                    ctx.globalAlpha = this.alpha;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, false);
+                    ctx.fillStyle = this.color;
+                    ctx.fill();
+                    ctx.closePath();
+                    ctx.restore();
+                }
+                update() {
+                    this.x += this.velocity.x;
+                    this.y += this.velocity.y;
+                    this.alpha -= 0.02;
+                    this.draw();
+                }
+            }
+            
+            const initBubbles = () => {
+                 bubbles = [];
+                 const colors = ['#a7f3d0', '#fecaca', '#fde68a', '#bfdbfe'];
+                 for (let i = 0; i < 20; i++) {
+                    const radius = Math.random() * 20 + 15;
+                    const x = Math.random() * (canvas.width - radius * 2) + radius;
+                    const y = canvas.height + Math.random() * canvas.height;
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    const velocity = Math.random() * 1.5 + 0.5;
+                    bubbles.push(new Bubble(x, y, radius, color, velocity));
+                }
+            }
+
+            function animate() {
+                animationFrameId = requestAnimationFrame(animate);
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                
+                bubbles.forEach((bubble, index) => {
+                    if (bubble.y + bubble.radius < 0) {
+                        setTimeout(() => {
+                           bubbles.splice(index, 1);
+                           const radius = Math.random() * 20 + 15;
+                           const x = Math.random() * (canvas.width - radius * 2) + radius;
+                           const y = canvas.height + radius;
+                           const colors = ['#a7f3d0', '#fecaca', '#fde68a', '#bfdbfe'];
+                           const color = colors[Math.floor(Math.random() * colors.length)];
+                           const velocity = Math.random() * 1.5 + 0.5;
+                           bubbles.push(new Bubble(x, y, radius, color, velocity));
+                        }, 0);
+                    }
+                    bubble.update();
+                });
+
+                particles.forEach((particle, index) => {
+                    if (particle.alpha <= 0) {
+                        particles.splice(index, 1);
+                    }
+                    particle.update();
+                });
+            }
+
+            canvas.addEventListener('click', (event) => {
+                const rect = canvas.getBoundingClientRect();
+                const mouse = {
+                    x: event.clientX - rect.left,
+                    y: event.clientY - rect.top
+                };
+
+                for (let i = bubbles.length - 1; i >= 0; i--) {
+                    const bubble = bubbles[i];
+                    const dist = Math.hypot(mouse.x - bubble.x, mouse.y - bubble.y);
+                    if (dist - bubble.radius < 1) {
+                        // Pop effect
+                        for (let j = 0; j < bubble.radius * 0.5; j++) {
+                            particles.push(new Particle(bubble.x, bubble.y, Math.random() * 2 + 1, bubble.color, {
+                                x: (Math.random() - 0.5) * (Math.random() * 6),
+                                y: (Math.random() - 0.5) * (Math.random() * 6)
+                            }));
+                        }
+                        bubbles.splice(i, 1);
+                    }
+                }
+            });
+
+            startGameBtn.addEventListener('click', () => {
+                preGameScreen.classList.add('hidden');
+                gameScreen.classList.remove('hidden');
+                gameScreen.classList.add('flex');
+                resizeCanvas();
+                initBubbles();
+                if (animationFrameId) {
+                    cancelAnimationFrame(animationFrameId);
+                }
+                animate();
+            });
+            window.addEventListener('resize', resizeCanvas);
+            
+            // --- Matchmaking & Solution Circle Logic ---
+            const matchmakingModal = document.getElementById('matchmaking-modal');
+            const matchmakingInputDiv = document.getElementById('matchmaking-input-div');
+            const matchmakingLoadingDiv = document.getElementById('matchmaking-loading-div');
+            const findCircleBtn = document.getElementById('find-circle-btn');
+            const matchmakingInput = document.getElementById('matchmaking-input');
+            const solutionCircleTitle = document.getElementById('solution-circle-title');
+            
+            findCircleBtn.addEventListener('click', () => {
+                const inputText = matchmakingInput.value.toLowerCase().trim();
+                if (!inputText) {
+                    alert('Please describe what is on your mind to find a circle.');
+                    return;
+                }
+
+                matchmakingInputDiv.classList.add('hidden');
+                matchmakingLoadingDiv.classList.remove('hidden');
+
+                // Simulate AI analysis
+                setTimeout(() => {
+                    let circleName = "General Wellness Circle"; // Default
+                    if (inputText.includes('exam') || inputText.includes('study') || inputText.includes('stress')) {
+                        circleName = "Exam Stress Solution Circle";
+                    } else if (inputText.includes('friend') || inputText.includes('lonely') || inputText.includes('new here')) {
+                        circleName = "Making Connections Circle";
+                    } else if (inputText.includes('family') || inputText.includes('home')) {
+                        circleName = "Family Pressures Circle";
+                    }
+                    
+                    solutionCircleTitle.textContent = circleName;
+                    
+                    // Close matchmaking modal and open solution circle modal
+                    matchmakingModal.classList.add('opacity-0');
+                    matchmakingModal.querySelector('.modal-content').classList.add('scale-95');
+                    setTimeout(() => {
+                        matchmakingModal.classList.add('pointer-events-none');
+                        matchmakingInputDiv.classList.remove('hidden');
+                        matchmakingLoadingDiv.classList.add('hidden');
+                        matchmakingInput.value = '';
+
+                        // Open solution circle modal
+                        const solutionModal = document.getElementById('solution-circle-modal');
+                        solutionModal.classList.remove('pointer-events-none', 'opacity-0');
+                        solutionModal.querySelector('.modal-content').classList.remove('scale-95');
+                        
+                        // Reset and start session
+                        resetSolutionCircle();
+                    }, 300);
+
+                }, 2500); // Simulate a 2.5 second matchmaking process
+            });
+
+            // Solution Circle Interaction
+            const stepContent = document.getElementById('step-content');
+            const nextStepBtn = document.getElementById('next-step-btn');
+            const steps = document.querySelectorAll('.step');
+            let currentStep = 1;
+
+            const stepData = {
+                1: { title: "Step 1: Share the Challenge", content: "One person shares what they're struggling with. The group's role is to listen with empathy, without offering advice yet. Take your time, we're here for you.", button: "Next Step: Brainstorm" },
+                2: { title: "Step 2: Brainstorm Ideas", content: "Now, everyone can gently suggest practical ideas and supportive strategies. Focus on positive, actionable thoughts. What's one small thing that might help?", button: "Next Step: Action Plan" },
+                3: { title: "Step 3: Choose an Action Step", content: "The group helps the person who shared choose ONE small, achievable step to try. The goal is not to solve everything, but to find one positive action to take.", button: "Finish Session" }
+            };
+
+            function updateStepUI() {
+                steps.forEach(step => step.classList.remove('step-active'));
+                const activeStep = document.querySelector(`.step-${currentStep}`);
+                if (activeStep) activeStep.classList.add('step-active');
+                
+                stepContent.innerHTML = `
+                    <h4 class="font-bold text-lg mb-2">${stepData[currentStep].title}</h4>
+                    <p class="text-gray-600">${stepData[currentStep].content}</p>
+                `;
+                nextStepBtn.textContent = stepData[currentStep].button;
+
+                if (currentStep === 3) {
+                    nextStepBtn.classList.remove('bg-pink-600', 'hover:bg-pink-700');
+                    nextStepBtn.classList.add('bg-purple-600', 'hover:bg-purple-700');
+                } else {
+                    nextStepBtn.classList.add('bg-pink-600', 'hover:bg-pink-700');
+                    nextStepBtn.classList.remove('bg-purple-600', 'hover:bg-purple-700');
+                }
+            }
+            
+            function resetSolutionCircle() {
+                currentStep = 1;
+                updateStepUI();
+            }
+
+            nextStepBtn.addEventListener('click', () => {
+                if (currentStep < 3) {
+                    currentStep++;
+                    updateStepUI();
+                } else {
+                    alert("Great session! You've identified an actionable step. The session will now end.");
+                    document.getElementById('close-solution-circle-btn').click();
+                }
+            });
+
+            // Close login modal on form submission (simulation)
+             document.querySelector('#auth-modal form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Login functionality would be handled here. Closing modal.');
+                const authModal = document.getElementById('auth-modal');
+                authModal.classList.add('opacity-0');
+                authModal.querySelector('.modal-content').classList.add('scale-95');
+                setTimeout(() => authModal.classList.add('pointer-events-none'), 300);
+            });
+             document.querySelector('#moderator-modal form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your application! We will review it and get back to you.');
+                 document.getElementById('close-moderator-modal-btn').click();
+            });
+
+        });
+    </script>
+</body>
+</html>
+
